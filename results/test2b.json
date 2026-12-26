@@ -1,0 +1,27 @@
+{
+ "soil_moisture_flood_node_before": 0.351,
+ "largest_change_possible": 0.149,
+ "era5_change_at_flood_node_13_17_august": 0.038,
+ "era5_highest_at_flood_node": 0.438,
+ "31.65 GHz": {
+  "points": 35722,
+  "slope_K_per_unit": -31.4,
+  "correlation": -0.464,
+  "greatest_drop_from_wet_ground_K": -4.7,
+  "drop_13_17_august_K": -13.8,
+  "share": 0.34,
+  "mean_change_at_the_wettest_hundredth_K": -8.6,
+  "change_of_moisture_there": 0.284
+ },
+ "22.235 GHz": {
+  "points": 35722,
+  "slope_K_per_unit": -27.0,
+  "correlation": -0.483,
+  "greatest_drop_from_wet_ground_K": -4.0,
+  "drop_13_17_august_K": -10.8,
+  "share": 0.37,
+  "mean_change_at_the_wettest_hundredth_K": -8.5,
+  "change_of_moisture_there": 0.284
+ },
+ "result": "PASS"
+}
