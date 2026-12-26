@@ -76,3 +76,11 @@ For the verdict Test 3c takes the place of Test 3 only in what is said about sta
 ### Results of Tests 3 and 3c (25 December 2026, local time)
 Test 3, now run to its end by the program: NO SUPPORT. Path 132 has 9.7 square kilometres of new water; the first run, with a poorer lining up, gave 9.5. The picture of 4 August on path 133 could not be lined up with any other because of its clouds.
 Test 3c: PASS. 160.9 square kilometres of new and 0.8 of lost water between 29 June and 22 August 1975. The picture of 22 August is placed 4.7 km wrong in the archive; it was lined up with the exactly placed picture of 9 September. This step was added after the first attempt to line up June with August had failed. At that point the water of 22 August had not been counted; that of June (13 square kilometres) had.
+
+### Result of Test 3b (25 December 2026, local time)
+SUPPORT by its rule: rank correlation -0.6. But only six cells could be compared, and with six cells such a value comes by chance about once in five tries. It carries little weight. The cell with the most new water (0.35 of it) also has the greatest drop.
+
+## Addendum 3, 25 December 2026 (local time), after the NASA files had been downloaded and before any of them was opened
+
+Details of Test 6 that the rule leaves open. Baseline: the 12 days that end 3 days before the window, day and night passes apart, at least 3 passes each, as in Test 1. At least 5 passes in the window. The inland nodes and the far nodes (more than 400 km from 33.0 N, 114.5 E), whose median is taken off, are those of Test 1. The files of the package (25 July to 2 September) fill the gap between the new files. The first window starts on 1 July, the last on 23 October 1975. "As low as the flood" means at one node at most -13.88 K at 31.65 GHz and at most -9.54 K at 22.235 GHz: the values of Test 1 at 33.0 N, 114.5 E. There are about 40 windows, so a single one with such a node is already more than 1 in 100 and means FAIL.
+Details of Test 5. The records with a beam in 26 to 40 N, 106 to 127 E are taken from the new files as the package took them from its own, and the package's function esmr_maps makes the maps. "Night" is what that function calls night and not flat. Each pass counts as one night.
