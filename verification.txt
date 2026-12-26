@@ -12,7 +12,9 @@ Section 2: Landsat
   [PASS] of these, from July to September: 8
   [PASS] of these, with water in more than 0.06 of it: 19750822 19760623 19811115
   [PASS] 23 June 1976: water by the rule in the land around the lake: 0.521
+  [PASS] 1975-08-22: part of the place where band 6 is below 0.10: 0.76
   [PASS] 1975-08-22: medians of bands 5, 6, 7, and water in both infrared bands: 0.116 0.087 0.051 0.915
+  [PASS] 1976-06-23: part of the place where band 6 is below 0.10: 0.007
   [PASS] 1976-06-23: medians of bands 5, 6, 7, and water in both infrared bands: 0.152 0.166 0.034 0.226
   [PASS] 1981-11-15: medians of bands 5, 6, 7, and water in both infrared bands: 0.135 0.157 0.154 0.004
 Section 3: Nimbus 5
@@ -35,7 +37,7 @@ Section 4: Nimbus 6
   [PASS] 31.65 GHz: lowest value K, km from 33.0 N 114.5 E, lowest far value K, ratio: -14.799 46.628 -8.355 1.771
   [PASS] 22.235 GHz: lowest value K, km from 33.0 N 114.5 E, lowest far value K, ratio: -9.537 0 -6.648 1.435
   [PASS] the values at 33.0 N, 114.5 E, K: -13.879 -9.537
-  [PASS] 31.65 GHz at 33.0 N, 114.5 E on 6 and 7 August, and on 26 to 29 August, K: -9.487 2.087
+  [PASS] 31.65 GHz at 33.0 N, 114.5 E on 6 August, on 7 August, and on 26 to 29 August, K: 1.312 -14.887 2.087
   [PASS] other storms: 9
   [PASS] 5 to 9 days after the rain: the flood, K: -13.837 -10.819
   [PASS] deepest of the other storms, K: -6.922 -5.66
@@ -44,4 +46,4 @@ Section 4: Nimbus 6
   [PASS] first days of these windows: 194 197 242 245 257
   [PASS] nodes at which this happens: 4
 
-41 checks passed, 0 failed
+43 checks passed, 0 failed

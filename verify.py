@@ -123,7 +123,7 @@ def landsat():
 
     red, infrared = (reflectance(two[f"1975-08-22_{b}"], "1975-08-22", b) for b in (5, 7))
     areas = [bodies(clear["1975-08-22"] & (infrared < limit) & (infrared < red))[0].sum() * KM2 for limit in (0.06, 0.08, 0.12, 0.14)]
-    check("its area with limits of 0.06, 0.08, 0.12 and 0.14 in band 7, square km", areas, (108, 135, 175, 195), 6)
+    check("its area with limits of 0.06, 0.08, 0.12 and 0.14 in band 7, square km", areas, (107.7, 134.9, 175.8, 194.4), 0.1)
 
     crops = np.load(DATA / "landsat_lake.npz")
     row, column = int(crops["first_row"]), int(crops["first_column"])
@@ -154,6 +154,8 @@ def landsat():
     for d, printed in (("1975-08-22", (0.116, 0.087, 0.051, 0.915)), ("1976-06-23", (0.152, 0.166, 0.034, 0.226)), ("1981-11-15", (0.135, 0.157, 0.154, 0.004))):
         c, w = clear_and_water(get(d, 5), get(d, 7))
         m = c & lake & np.isfinite(get(d, 6))
+        if d != "1981-11-15":
+            check(f"{d}: part of the place where band 6 is below 0.10", (get(d, 6)[m] < WATER).mean(), {"1975-08-22": 0.76, "1976-06-23": 0.01}[d], 0.006)
         check(f"{d}: medians of bands 5, 6, 7, and water in both infrared bands", [np.median(get(d, b)[m]) for b in (5, 6, 7)] + [(w & (get(d, 6) < get(d, 5)))[m].mean()], printed, 0.0016)
 
 
@@ -182,7 +184,7 @@ def nimbus5():
         check(f"{name}: the four nights, and the lowest other night, K", own + [least], printed + (lowest,), 0.06)
     d = z[flood[0]] - usual
     cell = lambda la, lo: d[np.flatnonzero(z["glat"] == la)[0], np.flatnonzero(z["glon"] == lo)[0]]
-    check("22 August beside the lake (33.75 and 33.5 N, 114.5 E), K", (cell(33.75, 114.5), cell(33.5, 114.5)), (-25, -29), 0.7)
+    check("22 August beside the lake (33.75 and 33.5 N, 114.5 E), K", (cell(33.75, 114.5), cell(33.5, 114.5)), (-25, -28), 0.5)
     check("22 August on the plain (33.25 N, 114.5 and 115.0 E), K", (cell(33.25, 114.5), cell(33.25, 115.0)), (-31, -34), 0.7)
     first = np.load(DATA / "esmr_grids_first.npz")
     for k, printed in (("g_1975m0528t014327", (-16.6, -26.5)), ("g_1975m0528t160103", (4.4, 8.7))):
@@ -242,7 +244,7 @@ def nimbus6():
 
     c = changes(221)
     on = lambda first, last: np.nanmean(c[0][(day >= first) & (day < last + 1), here])
-    check("31.65 GHz at 33.0 N, 114.5 E on 6 and 7 August, and on 26 to 29 August, K", (on(218, 219), on(238, 241)), (-9.5, 2.1), 0.3)
+    check("31.65 GHz at 33.0 N, 114.5 E on 6 August, on 7 August, and on 26 to 29 August, K", (on(218, 218), on(219, 219), on(238, 241)), (1.3, -14.9, 2.1), 0.1)
     after = lambda values, node, last: np.nanmean(values[(day >= last + 5) & (day < last + 10), node])
     storms = list(csv.DictReader(open(DATA / "storms.csv")))
     drop = []

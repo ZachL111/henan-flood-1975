@@ -19,17 +19,19 @@ that fits.
 - In 44 usable pictures of the place from 1973 to 1983 the lake appears once.
 - A newspaper account of 2009 describes a flood in this district after the Sha river broke its dike. The water is
   not from the Banqiao reservoir.
-- On the night of the same day Nimbus 5 measured a cold zone in the microwave, the sign of open water and soaked
+- On the night of 22 August 1975 Nimbus 5 measured a cold zone in the microwave, the sign of open water and soaked
   ground. It lies around this lake and on the plain of the Hong and Ru rivers below the Banqiao dam.
 - On four nights from 22 to 30 August this plain is 13.2 to 24.1 kelvins colder, relative to the plain farther
   north, than on 17 nights of August and early September 1973 and 1974. The lowest of those nights is 6.2 kelvins
   below the others.
 
 The coarser radiometer of Nimbus 6 shows a drop at the same place. Drops as deep came in three other cases after
-heavy rain, so this signal cannot stand alone. One of the tests fixed beforehand failed for this reason, and the
-paper reports it.
+heavy rain, so this signal cannot stand alone. One of the tests fixed beforehand failed for this reason. By those
+rules the verdict was undetermined and nothing was to be published. The author set that rule aside, see Section 5 of
+the paper.
 
-We found no earlier satellite study of this flood. Chinese journals that are closed to search engines were not covered.
+We found no earlier satellite study of this flood. A spy satellite photograph of the broken dam from December 1975 has been
+[published](https://spacefromspace.com/declassified-satellite-images/zhumadian-china-19751217-d3c1211-100084a042/). Chinese journals that are closed to search engines were not covered.
 
 ## Files
 

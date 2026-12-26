@@ -12,5 +12,6 @@ They need NumPy, SciPy, Matplotlib, Rasterio, Numcodecs and Requests, and write 
 | `twodays.py`, `allyears.py`, `bandsix.py`, `fields.py` | Landsat: 21 August, all dates from 1973 to 1983, band 6, bare fields |
 | `build_data.py`, `figures.py` | Write the files in `data/` and the figures |
 
+`fetch_landsat.py` fetches bands 5 and 7 of path 133 only. The other bands and path 132 come from the same archive.
 The Nimbus files are expected in `data/external/nasa/`, or in the folder named by the variable `NIMBUS_FILES`.
 `data/manifest/raw_file_list.csv` lists the files of the first look, `data/manifest/nasa_files.tsv` those of the comparison.
