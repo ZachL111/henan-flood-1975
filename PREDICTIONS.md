@@ -60,3 +60,15 @@ SUPPORTED (B): in Test 1 the place is right in both channels (this is so), Tests
 Publishing needs SUPPORTED (B), and the paper must say that the first rule was not met and why. Without the data of Test 6 nothing is published.
 
 The words "usual value of the spot position" in Test 1 were read as the median over all scans of the globe. This drops many scans near the South Pole. With the median over the scans that touch the region, 38 scans are dropped, the same ones, and no number changes.
+
+## Addendum 2, 25 December 2026 (local time), after the four pictures of Test 3 had been opened
+
+Test 3 as written gives NO SUPPORT: 9.5 square kilometres of new water on path 132. Path 133 gives nothing, because the picture of 4 August is covered with small clouds, against 12 percent in the catalogue.
+But the picture of 22 August 1975 was seen when the pictures were lined up, and it shows a large sheet of water near 33.8 N, 114.3 E. So what follows was written with that picture known. The pictures it is compared with have not been opened.
+
+### Test 3c. Is the sheet of water of 22 August 1975 flood water? (new data)
+Water, clouds and new water as in Test 3. Before: 29 June 1975 (path 133, row 36). Other dates of the same path and row: 6 May, 9 September and 15 October 1975, 29 July 1976, 10 August and 6 September 1979. The sheet: all water of 22 August that forms bodies of at least 1 square kilometre after gaps of up to 120 m are closed, within 40 km of 33.8 N, 114.3 E.
+PASS: at least 100 square kilometres of new water between 29 June and 22 August 1975, at least three times as much new as lost water, and on each of the three dates of 1976 and 1979 less than a fifth of the sheet that can be seen is water. FAIL: on any of those three dates more than half of it is water. Otherwise UNCLEAR.
+The dates of 1975 after the flood show how the water went away and do not count.
+Test 3b is made with the new water of 22 August found here.
+For the verdict Test 3c takes the place of Test 3 only in what is said about standing water, not in verdict A.
