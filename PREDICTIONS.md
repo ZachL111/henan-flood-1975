@@ -49,3 +49,14 @@ The question is whether the drop is the flood of August 1975. How much of it is 
 Only if the verdict is SUPPORTED or CONFIRMED and no fatal point of a hostile review by a session that has not seen the work is left open. If somebody has shown the flood in satellite data before, the paper says so and claims no more than an independent measurement.
 
 A rule is not changed after its data were opened. Additions carry their date and time.
+
+## Addendum 1, 25 December 2026 (local time), after Test 1 and before any new data were opened
+
+Test 1 is UNCLEAR. The lowest inland node is where it was expected in both channels (47 km from 33.0 N, 114.5 E at 31.65 GHz, 0 km at 22.235 GHz). At 31.65 GHz it is 1.77 times as deep as the lowest far node. At 22.235 GHz it is only 1.43 times as deep, and the rule asks for 1.5. The far node is at 41 N, 108 E.
+By section 3 the verdict can therefore not become SUPPORTED or CONFIRMED any more. This stands and is reported as verdict A.
+
+The rule gave a fixed factor in the channel that water vapour disturbs most, and this factor was a guess. Test 6 asks the same question with new data and without a guessed factor: does a drop as deep as this one, in both channels, occur without a flood? So there is a second verdict B, with stricter conditions elsewhere:
+SUPPORTED (B): in Test 1 the place is right in both channels (this is so), Tests 2a, 2b and 6 are all passed, and no test has failed. Otherwise UNDETERMINED (B).
+Publishing needs SUPPORTED (B), and the paper must say that the first rule was not met and why. Without the data of Test 6 nothing is published.
+
+The words "usual value of the spot position" in Test 1 were read as the median over all scans of the globe. This drops many scans near the South Pole. With the median over the scans that touch the region, 38 scans are dropped, the same ones, and no number changes.

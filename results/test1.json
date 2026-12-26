@@ -1,0 +1,42 @@
+{
+ "31.65 GHz": {
+  "nodes": 1046,
+  "lowest_K": -14.8,
+  "at": [
+   33.0,
+   114.0
+  ],
+  "passes": 15,
+  "km_from_33N_114_5E": 47,
+  "lowest_far_K": -8.35,
+  "far_at": [
+   30.0,
+   112.0
+  ],
+  "ratio": 1.77,
+  "at_33N_114_5E": -13.88
+ },
+ "22.235 GHz": {
+  "nodes": 1046,
+  "lowest_K": -9.54,
+  "at": [
+   33.0,
+   114.5
+  ],
+  "passes": 14,
+  "km_from_33N_114_5E": 0,
+  "lowest_far_K": -6.65,
+  "far_at": [
+   41.0,
+   108.0
+  ],
+  "ratio": 1.43,
+  "at_33N_114_5E": -9.54
+ },
+ "result": "UNCLEAR",
+ "files": 100,
+ "spots": 497341,
+ "spots_kept": 396982,
+ "scans_dropped": 6143,
+ "passes_used": 114
+}
