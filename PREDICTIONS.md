@@ -1,0 +1,51 @@
+# Tests and rules, fixed before the new data were opened
+
+Subject: the flood of August 1975 in southern Henan, China, in which the Banqiao and Shimantan dams failed. An earlier session handed over a package that says two weather satellites recorded this flood with microwave instruments: Nimbus 6 (SCAMS, 22.235 and 31.65 GHz) from 7 August on, and Nimbus 5 (ESMR, 19.35 GHz) on 20 to 30 August. This repository holds the audit of that claim.
+
+## 1. What was known when these rules were written
+
+- The whole package had been read: notes, program, figures, and the report of a blind check. Its program had been run and gives every number again. The 129 raw files agree with their checksums.
+- SCAMS: mean drop at 9 to 17 August, best centre 33.25 N, 114.00 E, "open water" of 9,247 square kilometres; blind check 32.9 N, 114.4 E, lowest of 1,043 inland cells, 11 K at 31.65 GHz over 7 to 25 August.
+- ESMR: six August nights 4 to 12 K below three nights of late May and 1 June in the flood box. Two day passes of May and June show a cold area that nobody has explained.
+- From catalogues only, no picture opened: Landsat 2 has nearly cloud-free scenes of 21 and 22 August 1975 (rows north of 33.5 N) and scenes of 16 July, 4 August, 8 and 9 September of the same paths. The film catalogue of the US Geological Survey has KH-9 frames of 1 August and 11 September 1975 over the lower Huai, east of 116.3 E. NASA's archive has SCAMS files from 16 June 1975 to 31 May 1976 and ESMR files of August 1973, 1974 and 1976. The NASA files need a personal login.
+- Nothing had been looked up yet in weather stations or reanalysis.
+
+## 2. Tests
+
+### Test 1. The drop, measured again (known data, new program)
+Own decoder from the 100 raw SCAMS files. Spots with both window channels between 150 and 320 K; a scan is dropped if its 53.85 or 55.45 GHz values differ from the usual value of the spot position by more than 15 K in the median. Nodes every 0.5 degrees, 24 to 42 N and 104 to 126 E. The value of a node in a pass is that of the nearest spot if it is within 80 km. Baseline: median of the passes of 25 July to 5 August, day and night apart, at least 3 passes. From each pass the median change of all inland nodes more than 400 km from 33.0 N, 114.5 E is subtracted. Inland: baseline at 31.65 GHz of at least 255 K and at least 200 km from every node below 230 K. D is the mean change of the passes of 9 to 17 August, at least 5 passes.
+PASS: in both channels the lowest inland node lies within 100 km of 33.0 N, 114.5 E, and its D is at least 1.5 times the lowest D of nodes more than 400 km away. FAIL: in either channel the lowest node is more than 200 km away. Otherwise UNCLEAR.
+
+### Test 2. Is it only rain-wet ground? (new data)
+2a, rain gauges. Daily rain of the Chinese stations of GHCN-Daily, 25 July to 2 September 1975, 24 to 42 N, 104 to 120 E. An event: at least 100 mm in three days at a station more than 350 km from 33.0 N, 114.5 E and on an inland node; stations of one storm less than 150 km apart count once, with the wettest. For each event D of Test 1 at the nearest node is averaged over days 5 to 9 after its last day with 25 mm or more. The flood gets the same, with the last such day at the stations within 150 km of 33.0 N, 114.5 E.
+PASS: at least five events, and the flood is lower than all of them in both channels. FAIL: with at least five events, one in five or more is as low as the flood in both channels. Otherwise UNCLEAR.
+2b, soil moisture. ERA5 soil moisture of the top 7 cm at the inland nodes, at the hour of each pass. Change of both quantities against the same baseline as in Test 1. For nodes more than 350 km from 33.0 N, 114.5 E and passes from 7 August to 2 September a straight line of brightness change against moisture change is fitted (least squares). The drop that wet ground can give at most is the slope times the change from the baseline of the flood node to 0.50 cubic metres per cubic metre, more than any soil there can hold for days.
+PASS: this greatest drop is less than half of the drop of 13 to 17 August at the flood node, in both channels. FAIL: it is as large or larger in both channels. Otherwise UNCLEAR.
+
+### Test 3. Water in Landsat pictures of 21 and 22 August 1975 (new data)
+Landsat 2 MSS, paths 132 and 133, row 36. Water: reflectance at the top of the atmosphere in band 7 below 0.10 and below that of band 5. Clouds (band 5 above 0.25) and everything within 1.5 km of them are left out of both pictures of a pair, and so is what lies outside the overlap. Area looked at: 33.4 to 34.2 N, 113.0 to 116.6 E. Pairs: 21 August against 16 July 1975 (path 132) and 22 August against 4 August 1975 (path 133). New water: water in August, not within 300 m of water in the earlier picture. Lost water: the same the other way round.
+PASS: over both paths at least 100 square kilometres of new water, and at least three times as much new as lost water. NO SUPPORT: less than 20 square kilometres. Otherwise UNCLEAR. This cannot refute the claim, because the pictures end north of the main flood area.
+3b, only if 3 is passed: on the 0.25-degree cells of the ESMR maps that Landsat covers to at least half, the share of new water against the mean ESMR change of the nights of 20, 22 and 26 August. Support if the rank correlation is -0.4 or lower.
+
+### Test 4. KH-9 film of 1 August and 11 September 1975 (new data)
+For information only: it lies downstream and the second date is two weeks after the last microwave signal. Looked at after Test 3. What is seen is described, and it does not count in the verdict.
+
+### Test 5. ESMR against August of other years (new data, NASA login needed)
+The package compares August 1975 with late May. Here the night passes of 10 August to 5 September 1973 and 1974 are the comparison, with the package's own program, box (31.9 to 33.9 N, 113.5 to 116.5 E) and rules for usable passes. Each night of August 1975 minus the mean of these nights; each of these nights minus the mean of the others. Only nights with at least 60 of 104 cells.
+PASS: every such night of 20 to 30 August 1975 is lower than all nights of 1973 and 1974. FAIL: the mean of the 1975 nights is not lower than 19 in 20 of the other nights. Otherwise UNCLEAR.
+
+### Test 6. How often such a drop comes without a flood (new data, NASA login needed)
+SCAMS files of 16 June to 24 July and 3 September to 31 October 1975. The measure of Test 1 for every 9-day window, moved by 3 days, against the 12 days that end 3 days before it, at every inland node. Windows that touch 7 August to 2 September within 350 km of 33.0 N, 114.5 E are left out.
+PASS: no node in any window is as low as the flood in both channels. FAIL: more than 1 in 100 of the windows hold such a node. Otherwise UNCLEAR, and each case is looked up.
+
+### Test 7. Has anybody shown this before? (search)
+English and Chinese literature, NASA reports on Nimbus 5 and 6 of 1975 to 1980, the Nimbus 6 data catalogue, GitHub, Zenodo, and AI research collections. The result is reported as "we found" or "we did not find".
+
+## 3. Verdict
+CONFIRMED: Tests 1, 2a, 2b, 5 and 6 passed, and Test 3 passed. SUPPORTED: Test 1 passed, at least one part of Test 2 passed, no test failed. REFUTED: Test 1 failed, or 2a and 2b both failed. Otherwise UNDETERMINED. A test without data counts as not passed and not failed.
+The question is whether the drop is the flood of August 1975. How much of it is standing water and how much is soaked ground is a second question, and it gets its own answer.
+
+## 4. Publishing
+Only if the verdict is SUPPORTED or CONFIRMED and no fatal point of a hostile review by a session that has not seen the work is left open. If somebody has shown the flood in satellite data before, the paper says so and claims no more than an independent measurement.
+
+A rule is not changed after its data were opened. Additions carry their date and time.
