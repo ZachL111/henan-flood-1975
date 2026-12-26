@@ -113,7 +113,7 @@ def microwave():
         i = [n for n, k in enumerate(other) if k[:4] == year]
         side.plot([when(other[n]) for n in i], [a[n] for n in i], marker, ms=4.6, mfc="white", mec=GREY, mew=1.0)
     side.plot([when(k) for k in flood], b, "o", ms=6, color=BLUE)
-    side.text(233, -19.6, "1975", fontsize=9, ha="center")
+    side.text(235.6, -18.6, "1975", fontsize=9, ha="left")
     side.text(250.5, 9.6, "1974 (circles), 1973 (square)", fontsize=8.5, ha="right")
     side.set(ylim=(-21, 12), xlim=(219, 251), yticks=(-20, -10, 0, 10))
     side.set_xticks([date(1975, m_, d).timetuple().tm_yday for m_, d in ((8, 10), (8, 20), (8, 30))])

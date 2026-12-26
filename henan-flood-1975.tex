@@ -6,6 +6,7 @@
 \usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
             headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{xcolor}
@@ -260,7 +261,7 @@ test that failed.
 \setlength{\tabcolsep}{5pt}
 \caption{The tests and their outcomes.}
 \label{tab:rules}
-\begin{tabular}{@{}p{.60\textwidth}l@{}}
+\begin{tabular}{@{}p{.55\textwidth}>{\raggedright\arraybackslash}p{.38\textwidth}@{}}
 \toprule
 Test & Outcome \\
 \midrule
