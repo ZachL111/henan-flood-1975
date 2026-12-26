@@ -1,0 +1,31 @@
+{
+ "overlap": {
+  "seen_both_km2": 1128,
+  "water_21_km2": 8.3,
+  "water_22_km2": 7.0,
+  "of_21_near_22": 0.94,
+  "of_22_near_21": 0.97,
+  "sheet_in_overlap_km2": 4.1,
+  "sheet_wet_on_21": 0.88,
+  "sheet_wet_on_16_july": 0.0
+ },
+ "area_by_limit_km2": {
+  "0.06": 110.8,
+  "0.08": 144.2,
+  "0.1": 174.7,
+  "0.12": 197.2,
+  "0.14": 216.0
+ },
+ "outline_km2": 204.8,
+ "hidden_by_cloud_or_shadow_margin_in_outline_km2": 4.3,
+ "extent": {
+  "lat": [
+   33.63,
+   33.99
+  ],
+  "lon": [
+   114.15,
+   114.59
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "1975-08-22": {
+  "points": 43843,
+  "band_5": 0.116,
+  "band_6": 0.087,
+  "band_7": 0.051,
+  "band_7_at_its_lowest_value": 0.0,
+  "wet_by_band_7": 1.0,
+  "wet_by_band_6_and_7": 0.915
+ },
+ "1976-06-23": {
+  "points": 35587,
+  "band_5": 0.152,
+  "band_6": 0.166,
+  "band_7": 0.034,
+  "band_7_at_its_lowest_value": 0.36,
+  "wet_by_band_7": 0.793,
+  "wet_by_band_6_and_7": 0.226
+ },
+ "1981-11-15": {
+  "points": 43843,
+  "band_5": 0.135,
+  "band_6": 0.157,
+  "band_7": 0.154,
+  "band_7_at_its_lowest_value": 0.18,
+  "wet_by_band_7": 0.18,
+  "wet_by_band_6_and_7": 0.004
+ }
+}

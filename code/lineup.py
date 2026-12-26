@@ -9,7 +9,7 @@ def detail(x):
     return np.where(np.isfinite(x), x - ndi.uniform_filter(np.nan_to_num(x, nan=float(np.nanmedian(x))), 31), 0).astype("f4")
 
 
-def tiles(ref, pic):
+def tiles(ref, pic, SIZE=SIZE, STEP=STEP, REACH=REACH):
     """(row, column, shift down, shift right, height of the peak) for each tile that both pictures cover."""
     R, P = [detail(x) for x in ref], [detail(x) for x in pic]
     h, out = SIZE // 2, []
@@ -30,9 +30,9 @@ def tiles(ref, pic):
     return np.array(out, float).reshape(-1, 5)
 
 
-def line_up(ref, pic, others=()):
+def line_up(ref, pic, others=(), **tile):
     """Returns the bands of pic (and others) in the place of ref, and a note; None if fewer than 3 tiles agree."""
-    t = tiles(ref, pic)
+    t = tiles(ref, pic, **tile)
     good = t[t[:, 4] >= PEAK]
     if len(good):
         good = good[(np.abs(good[:, 2:4] - np.median(good[:, 2:4], 0)) <= 8).all(1)]

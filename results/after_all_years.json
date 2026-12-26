@@ -1,0 +1,502 @@
+{
+ "pictures": 60,
+ "used": 44,
+ "greatest_share_on_another_date": {
+  "scene": "LM02_L1TP_133036_19760623",
+  "sheet_seen": 0.81,
+  "sheet_wet": 0.793,
+  "box_seen": 0.78,
+  "box_water_km2": 991.2,
+  "largest_body_km2": 965.4
+ },
+ "greatest_body_on_another_date": {
+  "scene": "LM02_L1TP_133036_19760623",
+  "sheet_seen": 0.81,
+  "sheet_wet": 0.793,
+  "box_seen": 0.78,
+  "box_water_km2": 991.2,
+  "largest_body_km2": 965.4
+ },
+ "rows": [
+  {
+   "scene": "LM01_L1TP_133036_19731121",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.001,
+   "box_seen": 0.97,
+   "box_water_km2": 3.0,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM01_L1TP_133036_19731209",
+   "sheet_seen": 0.09,
+   "sheet_wet": 0.0,
+   "box_seen": 0.41,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM01_L1GS_133036_19740201",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 8,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM01_L1TP_133036_19740327",
+   "sheet_seen": 0.94,
+   "sheet_wet": 0.0,
+   "box_seen": 0.83,
+   "box_water_km2": 1.2,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM02_L1TP_133036_19750331",
+   "sheet_seen": 0.83,
+   "sheet_wet": 0.0,
+   "box_seen": 0.75,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM02_L1TP_133036_19750506",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.0,
+   "box_seen": 1.0,
+   "box_water_km2": 4.6,
+   "largest_body_km2": 0.6
+  },
+  {
+   "scene": "LM02_L1TP_133036_19750629",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.002,
+   "box_seen": 0.98,
+   "box_water_km2": 8.6,
+   "largest_body_km2": 0.7
+  },
+  {
+   "scene": "LM02_L1GS_133036_19750804",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 7,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM02_L1GS_133036_19750822",
+   "sheet_seen": 1.0,
+   "sheet_wet": 1.0,
+   "box_seen": 0.43,
+   "box_water_km2": 168.4,
+   "largest_body_km2": 133.1
+  },
+  {
+   "scene": "LM02_L1TP_133036_19750909",
+   "sheet_seen": 0.92,
+   "sheet_wet": 0.003,
+   "box_seen": 0.77,
+   "box_water_km2": 8.5,
+   "largest_body_km2": 2.5
+  },
+  {
+   "scene": "LM02_L1TP_133036_19751015",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.055,
+   "box_seen": 0.89,
+   "box_water_km2": 23.4,
+   "largest_body_km2": 10.8
+  },
+  {
+   "scene": "LM02_L1GS_133036_19751120",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 8,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM02_L1GS_133036_19751226",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 9,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM02_L1TP_133036_19760605",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 0.95,
+   "box_water_km2": 6.9,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM02_L1TP_133036_19760623",
+   "sheet_seen": 0.81,
+   "sheet_wet": 0.793,
+   "box_seen": 0.78,
+   "box_water_km2": 991.2,
+   "largest_body_km2": 965.4
+  },
+  {
+   "scene": "LM02_L1GS_133036_19760711",
+   "sheet_seen": 0.7,
+   "sheet_wet": 0.022,
+   "box_seen": 0.75,
+   "box_water_km2": 22.3,
+   "largest_body_km2": 5.7
+  },
+  {
+   "scene": "LM02_L1TP_133036_19760729",
+   "sheet_seen": 0.93,
+   "sheet_wet": 0.006,
+   "box_seen": 0.82,
+   "box_water_km2": 8.9,
+   "largest_body_km2": 2.9
+  },
+  {
+   "scene": "LM02_L1GS_133036_19760903",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 7,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM02_L1TP_133036_19760921",
+   "sheet_seen": 0.21,
+   "sheet_wet": 0.003,
+   "box_seen": 0.14,
+   "box_water_km2": 3.0,
+   "largest_body_km2": 0.6
+  },
+  {
+   "scene": "LM02_L1TP_133036_19761009",
+   "sheet_seen": 0.53,
+   "sheet_wet": 0.004,
+   "box_seen": 0.61,
+   "box_water_km2": 5.1,
+   "largest_body_km2": 0.2
+  },
+  {
+   "scene": "LM02_L1TP_133036_19761114",
+   "sheet_seen": 0.94,
+   "sheet_wet": 0.007,
+   "box_seen": 0.8,
+   "box_water_km2": 8.6,
+   "largest_body_km2": 0.6
+  },
+  {
+   "scene": "LM02_L1TP_133036_19761202",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 0.96,
+   "box_water_km2": 10.1,
+   "largest_body_km2": 2.3
+  },
+  {
+   "scene": "LM02_L1TP_133036_19770320",
+   "sheet_seen": 0.82,
+   "sheet_wet": 0.0,
+   "box_seen": 0.48,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM02_L1TP_133036_19770425",
+   "sheet_seen": 0.95,
+   "sheet_wet": 0.001,
+   "box_seen": 0.86,
+   "box_water_km2": 5.2,
+   "largest_body_km2": 0.7
+  },
+  {
+   "scene": "LM03_L1TP_133036_19780324",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 1.0,
+   "box_water_km2": 10.9,
+   "largest_body_km2": 3.3
+  },
+  {
+   "scene": "LM03_L1TP_133036_19780429",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.001,
+   "box_seen": 1.0,
+   "box_water_km2": 1.7,
+   "largest_body_km2": 0.1
+  },
+  {
+   "scene": "LM03_L1TP_133036_19780604",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.002,
+   "box_seen": 0.99,
+   "box_water_km2": 3.4,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM03_L1TP_133036_19780622",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.002,
+   "box_seen": 1.0,
+   "box_water_km2": 3.6,
+   "largest_body_km2": 0.2
+  },
+  {
+   "scene": "LM03_L1TP_133036_19780728",
+   "sheet_seen": 0.86,
+   "sheet_wet": 0.001,
+   "box_seen": 0.78,
+   "box_water_km2": 2.5,
+   "largest_body_km2": 0.2
+  },
+  {
+   "scene": "LM03_L1GS_133036_19780920",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 9,
+    "used": 1
+   }
+  },
+  {
+   "scene": "LM02_L1GS_133036_19790415",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 10,
+    "used": 1
+   }
+  },
+  {
+   "scene": "LM02_L1TP_133036_19790503",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.0,
+   "box_seen": 0.92,
+   "box_water_km2": 1.8,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM02_L1TP_133036_19790521",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.0,
+   "box_seen": 1.0,
+   "box_water_km2": 3.0,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM03_L1TP_133036_19790530",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.001,
+   "box_seen": 0.97,
+   "box_water_km2": 3.9,
+   "largest_body_km2": 0.2
+  },
+  {
+   "scene": "LM03_L1TP_133036_19790617",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.0,
+   "box_seen": 0.96,
+   "box_water_km2": 1.5,
+   "largest_body_km2": 0.2
+  },
+  {
+   "scene": "LM02_L1TP_133036_19790626",
+   "sheet_seen": 0.99,
+   "sheet_wet": 0.0,
+   "box_seen": 0.93,
+   "box_water_km2": 2.0,
+   "largest_body_km2": 0.1
+  },
+  {
+   "scene": "LM02_L1TP_133036_19790714",
+   "sheet_seen": 0.6,
+   "sheet_wet": 0.005,
+   "box_seen": 0.71,
+   "box_water_km2": 6.4,
+   "largest_body_km2": 0.4
+  },
+  {
+   "scene": "LM03_L1GS_133036_19790723",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 9,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM03_L1TP_133036_19790810",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.002,
+   "box_seen": 0.94,
+   "box_water_km2": 4.3,
+   "largest_body_km2": 0.3
+  },
+  {
+   "scene": "LM02_L1TP_133036_19790906",
+   "sheet_seen": 0.64,
+   "sheet_wet": 0.016,
+   "box_seen": 0.57,
+   "box_water_km2": 2.5,
+   "largest_body_km2": 0.6
+  },
+  {
+   "scene": "LM03_L1TP_133036_19791003",
+   "sheet_seen": 0.94,
+   "sheet_wet": 0.015,
+   "box_seen": 0.83,
+   "box_water_km2": 10.7,
+   "largest_body_km2": 1.7
+  },
+  {
+   "scene": "LM02_L1GS_133036_19791012",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 9,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM03_L1TP_133036_19791021",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.004,
+   "box_seen": 0.99,
+   "box_water_km2": 10.6,
+   "largest_body_km2": 1.0
+  },
+  {
+   "scene": "LM02_L1TP_133036_19791030",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 1.0,
+   "box_water_km2": 9.3,
+   "largest_body_km2": 0.5
+  },
+  {
+   "scene": "LM03_L1TP_133036_19791108",
+   "sheet_seen": 0.62,
+   "sheet_wet": 0.026,
+   "box_seen": 0.74,
+   "box_water_km2": 150.9,
+   "largest_body_km2": 45.5
+  },
+  {
+   "scene": "LM03_L1GS_133036_19791126",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 9,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM03_L1TP_133036_19791214",
+   "sheet_seen": 0.99,
+   "sheet_wet": 0.005,
+   "box_seen": 0.88,
+   "box_water_km2": 9.5,
+   "largest_body_km2": 0.8
+  },
+  {
+   "scene": "LM03_L1GS_133036_19801102",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 8,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM02_L1TP_133036_19810209",
+   "sheet_seen": 0.93,
+   "sheet_wet": 0.0,
+   "box_seen": 0.82,
+   "box_water_km2": 0.6,
+   "largest_body_km2": 0.1
+  },
+  {
+   "scene": "LM02_L1TP_133036_19810317",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 0.92,
+   "box_water_km2": 7.5,
+   "largest_body_km2": 0.4
+  },
+  {
+   "scene": "LM02_L1TP_133036_19810404",
+   "sheet_seen": 0.01,
+   "sheet_wet": 0.0,
+   "box_seen": 0.02,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM02_L1TP_133036_19810615",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 0.9,
+   "box_water_km2": 6.6,
+   "largest_body_km2": 0.6
+  },
+  {
+   "scene": "LM02_L1GS_133036_19810721",
+   "sheet_seen": 0.0,
+   "sheet_wet": 0.0,
+   "box_seen": 0.0,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  },
+  {
+   "scene": "LM02_L1GS_133036_19810826",
+   "note": "could not be lined up",
+   "tiles": {
+    "tiles": 8,
+    "used": 0
+   }
+  },
+  {
+   "scene": "LM03_L1TP_133036_19811028",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.001,
+   "box_seen": 0.88,
+   "box_water_km2": 3.4,
+   "largest_body_km2": 0.8
+  },
+  {
+   "scene": "LM03_L1GS_133036_19811115",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.18,
+   "box_seen": 0.92,
+   "box_water_km2": 453.2,
+   "largest_body_km2": 452.4
+  },
+  {
+   "scene": "LM03_L1TP_133036_19811203",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.005,
+   "box_seen": 0.91,
+   "box_water_km2": 11.8,
+   "largest_body_km2": 2.7
+  },
+  {
+   "scene": "LM03_L1TP_133036_19821110",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.003,
+   "box_seen": 1.0,
+   "box_water_km2": 9.1,
+   "largest_body_km2": 0.7
+  },
+  {
+   "scene": "LM03_L1TP_133036_19830121",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.001,
+   "box_seen": 1.0,
+   "box_water_km2": 5.4,
+   "largest_body_km2": 0.4
+  },
+  {
+   "scene": "LM03_L1TP_133036_19830208",
+   "sheet_seen": 1.0,
+   "sheet_wet": 0.0,
+   "box_seen": 1.0,
+   "box_water_km2": 0.0,
+   "largest_body_km2": 0.0
+  }
+ ]
+}
