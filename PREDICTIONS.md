@@ -75,4 +75,4 @@ For the verdict Test 3c takes the place of Test 3 only in what is said about sta
 
 ### Results of Tests 3 and 3c (25 December 2026, local time)
 Test 3, now run to its end by the program: NO SUPPORT. Path 132 has 9.7 square kilometres of new water; the first run, with a poorer lining up, gave 9.5. The picture of 4 August on path 133 could not be lined up with any other because of its clouds.
-Test 3c: PASS. 160.9 square kilometres of new and 0.8 of lost water between 29 June and 22 August 1975. The picture of 22 August is placed 4.7 km wrong in the archive; it was lined up with the exactly placed picture of 9 September. This step was added after the first attempt to line up June with August had failed, and before any water was counted.
+Test 3c: PASS. 160.9 square kilometres of new and 0.8 of lost water between 29 June and 22 August 1975. The picture of 22 August is placed 4.7 km wrong in the archive; it was lined up with the exactly placed picture of 9 September. This step was added after the first attempt to line up June with August had failed. At that point the water of 22 August had not been counted; that of June (13 square kilometres) had.

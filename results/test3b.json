@@ -1,0 +1,56 @@
+{
+ "cells": 6,
+ "rank_correlation": -0.6,
+ "chance": 0.208,
+ "result": "SUPPORT",
+ "cells_list": [
+  {
+   "lat": 34.0,
+   "lon": 113.25,
+   "seen": 0.72,
+   "new_water": 0.0027,
+   "change_K": -2.6,
+   "nights": 3
+  },
+  {
+   "lat": 34.0,
+   "lon": 113.5,
+   "seen": 0.86,
+   "new_water": 0.0,
+   "change_K": -9.6,
+   "nights": 2
+  },
+  {
+   "lat": 34.0,
+   "lon": 113.75,
+   "seen": 0.87,
+   "new_water": 0.0005,
+   "change_K": -10.4,
+   "nights": 2
+  },
+  {
+   "lat": 34.0,
+   "lon": 114.0,
+   "seen": 0.72,
+   "new_water": 0.0001,
+   "change_K": -9.1,
+   "nights": 3
+  },
+  {
+   "lat": 34.0,
+   "lon": 114.25,
+   "seen": 0.56,
+   "new_water": 0.0445,
+   "change_K": -17.9,
+   "nights": 1
+  },
+  {
+   "lat": 33.75,
+   "lon": 114.25,
+   "seen": 0.51,
+   "new_water": 0.3535,
+   "change_K": -22.2,
+   "nights": 1
+  }
+ ]
+}
