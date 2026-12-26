@@ -17,7 +17,7 @@ def main():
     old = [f for f in glob.glob(RAW + "/Nimbus6-SCAMS_1975m*.TAP") if os.path.basename(f) in listed]
     new = glob.glob(str(ROOT / "data/external/nasa/Nimbus6-SCAMS_1975m*.TAP"))
     a, seen = [], 0
-    files = sorted(old + new, key=os.path.basename)
+    files = [f for _, f in sorted({os.path.basename(f): f for f in old + new}.items())]
     for f in files:                                      # only scans that touch the region are kept, to save memory
         x = load([f])
         near = (x[:, 3] > 22) & (x[:, 3] < 44) & (x[:, 4] > 101) & (x[:, 4] < 129)

@@ -8,7 +8,7 @@ import struct
 import numpy as np
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-RAW = os.environ.get("SCAMS_RAW", str(pathlib.Path.home() / "Downloads"))
+RAW = os.environ.get("NIMBUS_FILES", str(ROOT / "data/external/nasa"))
 FLOOD = (33.0, 114.5)
 LAT, LON = np.arange(24, 42.01, 0.5), np.arange(104, 126.01, 0.5)
 NLA, NLO = (a.ravel() for a in np.meshgrid(LAT, LON, indexing="ij"))

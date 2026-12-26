@@ -13,7 +13,7 @@ import numpy as np
 
 from scams import RAW, ROOT
 
-spec = importlib.util.spec_from_file_location("package", os.environ.get("PACKAGE_PROGRAM", str(ROOT / "code/package/reproduce_banqiao.py")))
+spec = importlib.util.spec_from_file_location("package", os.environ.get("PACKAGE_PROGRAM", str(ROOT / "programs/esmr_maps.py")))
 package = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(package)
 
@@ -36,7 +36,7 @@ def records(name):
 def main():
     listed = {line.split(",")[0] for line in open(ROOT / "data/manifest/raw_file_list.csv")}
     files = [f for f in glob.glob(RAW + "/Nimbus5-ESMR_1975m*.TAP") if os.path.basename(f) in listed] + glob.glob(str(ROOT / "data/external/nasa/Nimbus5-ESMR_*.TAP"))
-    files.sort(key=os.path.basename)
+    files = [f for _, f in sorted({os.path.basename(f): f for f in files}.items())]
     with tempfile.TemporaryDirectory() as tmp:
         rows, blob = [["file", "record_in_file"]], []
         for f in files:
@@ -50,7 +50,7 @@ def main():
         pathlib.Path(tmp, "esmr_region_records.bin").write_bytes(b"".join(blob))
         out, grids = package.esmr_maps(tmp)
     P = out["passes"]
-    old = np.load(ROOT / "data/package/esmr_grids.npz")
+    old = np.load(ROOT / "data/esmr_grids_first.npz")
     same = all(np.allclose(old[k], grids[k], equal_nan=True) for k in old.files if k.startswith("g_") and k in grids)
     print(len(files), "files", len(blob), "records; maps of the package reproduced:", same)
     la, lo = package.EGLAT, package.EGLON

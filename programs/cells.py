@@ -11,7 +11,7 @@ MAY = ("g_1975m0528t160103", "g_1975m0530t161735", "g_1975m0601t163543")
 
 
 def main():
-    g = np.load(ROOT / "data/package/esmr_grids.npz")
+    g = np.load(ROOT / "data/esmr_grids_first.npz")
     z = np.load(ROOT / "data/external/sheet_maps.npz")
     base = np.nanmean([g[k] for k in MAY], 0)
     each = np.array([g[k] - base for k in AUGUST])
