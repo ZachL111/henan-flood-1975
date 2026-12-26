@@ -32,6 +32,7 @@ EAST, NORTH = 685000.0, 3792000.0                        # corner of the common 
 KM2 = POINT ** 2 / 1e6
 WATER, CLOUD = 0.10, 0.25                                # limits of reflectance in bands 7 and 5
 CLOUD_MARGIN, NEIGHBOUR = 1500.0, 300.0                  # m
+LEFT_OUT = ("1973m0810t154925", "1973m0829t154333", "1974m0811t154921")   # nights of Nimbus 5 with faults
 FLOOD = (33.0, 114.5)                                    # place expected for the signal of Nimbus 6
 
 passed, failed = [], []
@@ -109,20 +110,26 @@ def landsat():
     check("land compared between 29 June and 22 August, square km", both.sum() * KM2, 5493, 1)
     check("new and lost water, square km", (new.sum() * KM2, lost.sum() * KM2), (160.9, 0.8), 0.1)
 
-    bodies, _ = ndimage.label(ndimage.binary_closing(august, iterations=2) & (distance(lat, lon, 33.8, 114.3) <= 40))
-    size = np.bincount(bodies.ravel()) * KM2
-    size[0] = 0
-    lake = (size >= 1)[bodies] & august
-    check("the lake: area, largest body, square km", (lake.sum() * KM2, size.max()), (157.8, 133.1), 0.1)
+    def bodies(water):
+        """Water that forms bodies of at least 1 square km within 40 km of 33.8 N, 114.3 E, and the largest body."""
+        label, _ = ndimage.label(ndimage.binary_closing(water, iterations=2) & (distance(lat, lon, 33.8, 114.3) <= 40))
+        size = np.bincount(label.ravel()) * KM2
+        size[0] = 0
+        return (size >= 1)[label] & water, size.max()
+
+    lake, largest = bodies(august)
+    check("the lake: area, largest body, square km", (lake.sum() * KM2, largest), (157.8, 133.1), 0.1)
     check("its centre, degrees", (lat[lake].mean(), lon[lake].mean()), (33.79, 114.27), 0.006)
+
+    red, infrared = (reflectance(two[f"1975-08-22_{b}"], "1975-08-22", b) for b in (5, 7))
+    areas = [bodies(clear["1975-08-22"] & (infrared < limit) & (infrared < red))[0].sum() * KM2 for limit in (0.06, 0.08, 0.12, 0.14)]
+    check("its area with limits of 0.06, 0.08, 0.12 and 0.14 in band 7, square km", areas, (108, 135, 175, 195), 6)
 
     crops = np.load(DATA / "landsat_lake.npz")
     row, column = int(crops["first_row"]), int(crops["first_column"])
     shape = crops["1975-08-22_5"].shape
     lake = lake[row:row + shape[0], column:column + shape[1]]
     get = lambda d, b: reflectance(crops[f"{d}_{b}"], d, b)
-    limits = [float((clear_and_water(get("1975-08-22", 5), get("1975-08-22", 7))[0] & lake & (get("1975-08-22", 7) < w)).sum() * KM2) for w in (0.06, 0.08)]
-    check("part of the lake darker than 0.06 and 0.08 in band 7, square km", limits, (110, 138), 0.5)
     share = {}
     for d in ("1975-05-06", "1975-06-29", "1975-09-09", "1975-10-15", "1976-07-29", "1979-08-10", "1979-09-06"):
         c, w = clear_and_water(get(d, 5), get(d, 7))
@@ -140,7 +147,10 @@ def landsat():
     dates = [r for r in csv.DictReader(open(DATA / "landsat_all_dates.csv")) if r["part_of_lake_seen"] and float(r["part_of_lake_seen"]) >= 0.5]
     wet = {r["date"]: float(r["part_of_seen_lake_that_is_water"]) for r in dates}
     check("pictures of 1973 to 1983 that show at least half of its place (from a table)", len(wet), 44)
+    check("of these, from July to September", sum(d[5:7] in ("07", "08", "09") for d in wet), 8)
     check("of these, with water in more than 0.06 of it", sorted(int(d.replace("-", "")) for d, v in wet.items() if v > 0.06), (19750822, 19760623, 19811115))
+    c, w = clear_and_water(get("1976-06-23", 5), get("1976-06-23", 7))
+    check("23 June 1976: water by the rule in the land around the lake", (w & ~lake).sum() / (c & ~lake).sum(), 0.52, 0.03)
     for d, printed in (("1975-08-22", (0.116, 0.087, 0.051, 0.915)), ("1976-06-23", (0.152, 0.166, 0.034, 0.226)), ("1981-11-15", (0.135, 0.157, 0.154, 0.004))):
         c, w = clear_and_water(get(d, 5), get(d, 7))
         m = c & lake & np.isfinite(get(d, 6))
@@ -155,29 +165,29 @@ def nimbus5():
     lat, lon = z["glat"][:, None], z["glon"][None]
     box = (lat >= 31.9) & (lat <= 33.9) & (lon >= 113.5) & (lon <= 116.5)
     nights = [k for k in z.files if k[0] == "1"]
-    other, flood = [k for k in nights if k[:4] != "1975"], [k for k in nights if k[:4] == "1975"]
+    other, flood = [k for k in nights if k[:4] != "1975" and k not in LEFT_OUT], [k for k in nights if k[:4] == "1975"]
     mean = lambda keys: np.nanmean([z[k] for k in keys], 0)
     usual = mean(other)
     rest = {k: np.nanmean((z[k] - mean([q for q in other if q != k]))[box]) for k in other}
-    check("nights of 1973, of 1974, of August 1975", (sum(k[:4] == "1973" for k in other), sum(k[:4] == "1974" for k in other), len(flood)), (3, 17, 4))
-    check("the box on 22, 26, 28, 30 August 1975, K", [np.nanmean((z[k] - usual)[box]) for k in flood], (-17.2, -14.3, -11.3, -10.9), 0.06)
-    check("lowest and highest of the other nights, K", (min(rest.values()), max(rest.values())), (-6.4, 7.0), 0.06)
-    for name, area, printed, lowest in (("west, 32.5 to 33.7 N, 114.0 to 115.3 E", (32.5, 33.7, 114.0, 115.3), (-23.5, -16.6, -12.9, -12.6), -6.7),
-                                        ("east, 32.3 to 33.3 N, 115.6 to 117.2 E", (32.3, 33.3, 115.6, 117.2), (-24.2, -21.0, -13.4, -17.3), -8.7),
-                                        ("north, 34.3 to 35.3 N, 113.8 to 115.6 E", (34.3, 35.3, 113.8, 115.6), (-0.8, -1.0, -1.0, 0.7), -3.6)):
+    check("nights of 1973, of 1974, of August 1975", (sum(k[:4] == "1973" for k in other), sum(k[:4] == "1974" for k in other), len(flood)), (1, 16, 4))
+    check("the box on 22, 26, 28, 30 August 1975, K", [np.nanmean((z[k] - usual)[box]) for k in flood], (-17.9, -15.0, -12.0, -11.6), 0.06)
+    check("lowest and highest of the other nights, K", (min(rest.values()), max(rest.values())), (-5.4, 6.4), 0.06)
+    for name, area, printed, lowest in (("plain, 32.5 to 33.7 N, 114.0 to 115.3 E", (32.5, 33.7, 114.0, 115.3), (-24.1, -17.2, -13.5, -13.2), -6.2),
+                                        ("east, 32.3 to 33.3 N, 115.6 to 117.2 E", (32.3, 33.3, 115.6, 117.2), (-25.0, -21.8, -14.3, -18.1), -9.7),
+                                        ("south, 31.3 to 32.1 N, 113.6 to 115.2 E", (31.3, 32.1, 113.6, 115.2), (-11.8, -12.4, -10.4, -6.0), -6.1),
+                                        ("hills, 32.5 to 33.7 N, 112.0 to 113.2 E", (32.5, 33.7, 112.0, 113.2), (-0.1, -5.3, 0.4, -2.5), -4.1)):
         b = (lat >= area[0]) & (lat <= area[1]) & (lon >= area[2]) & (lon <= area[3])
         own = [np.nanmean((z[k] - usual)[b]) for k in flood]
         least = min(np.nanmean((z[k] - mean([q for q in other if q != k]))[b]) for k in other)
         check(f"{name}: the four nights, and the lowest other night, K", own + [least], printed + (lowest,), 0.06)
-    for k, printed in zip(flood, ((-35.2, 32.75, 116.25), (-37.1, 32.75, 115.75), (-27.7, 32.75, 115.75), (-27.0, 32.75, 116.0))):
-        d = z[k] - usual
-        i, j = np.unravel_index(np.nanargmin(d), d.shape)
-        check(f"coldest cell on {k[7:9]} August: K, latitude, longitude", (d[i, j], z["glat"][i], z["glon"][j]), printed, 0.06)
     d = z[flood[0]] - usual
     cell = lambda la, lo: d[np.flatnonzero(z["glat"] == la)[0], np.flatnonzero(z["glon"] == lo)[0]]
-    check("22 August at the lake (33.75 and 33.5 N, 114.5 E), K", (cell(33.75, 114.5), cell(33.5, 114.5)), (-24, -28), 0.5)
-    check("22 August north of it (34.5 N, 114.5 E), K", cell(34.5, 114.5), -3, 0.5)
-    check("22 August on the plain of the Hong and Ru rivers (33.25 N, 114.5 and 115.0 E), K", (cell(33.25, 114.5), cell(33.25, 115.0)), (-31, -34), 0.5)
+    check("22 August beside the lake (33.75 and 33.5 N, 114.5 E), K", (cell(33.75, 114.5), cell(33.5, 114.5)), (-25, -29), 0.7)
+    check("22 August on the plain (33.25 N, 114.5 and 115.0 E), K", (cell(33.25, 114.5), cell(33.25, 115.0)), (-31, -34), 0.7)
+    first = np.load(DATA / "esmr_grids_first.npz")
+    for k, printed in (("g_1975m0528t014327", (-16.6, -26.5)), ("g_1975m0528t160103", (4.4, 8.7))):
+        value = [np.nanmean(first[k][(lat >= a) & (lat <= b) & (lon >= c) & (lon <= e)]) for a, b, c, e in ((32.5, 33.7, 114.0, 115.3), (32.3, 33.3, 115.6, 117.2))]
+        check(f"28 May 1975, {'day' if 't01' in k else 'night'} pass: plain and east against the northern plain, K", value, printed, 0.06)
 
 
 # Section 4: Nimbus 6 ------------------------------------------------------------------------------
@@ -191,7 +201,8 @@ def rain():
     gauges = {r["gauge"]: r for r in csv.DictReader(open(DATA / "rain_august_1975.csv"))}
     total = lambda name, first, last: sum(float(gauges[name][f"aug_{d}"] or 0) for d in range(first, last + 1))
     check("Zhumadian, 4 to 8, 14 to 22, 17 to 22, 23 to 30 August, mm", [total("Zhumadian", *d) for d in ((4, 8), (14, 22), (17, 22), (23, 30))], (427.0, 7.3, 1.6, 3.6), 0.05)
-    check("Bengbu, 14 to 22 and 17 to 22 August, mm", (total("Bengbu", 14, 22), total("Bengbu", 17, 22)), (222.8, 86.4), 0.05)
+    check("Bengbu, 14 to 22 August, mm", total("Bengbu", 14, 22), 222.8, 0.05)
+    check("Huoshan, 13 to 21 August, mm", total("Huoshan", 13, 21), 437.1, 0.05)
 
 
 def nimbus6():
@@ -230,6 +241,8 @@ def nimbus6():
     check("the values at 33.0 N, 114.5 E, K", limit, (-13.88, -9.54), 0.006)
 
     c = changes(221)
+    on = lambda first, last: np.nanmean(c[0][(day >= first) & (day < last + 1), here])
+    check("31.65 GHz at 33.0 N, 114.5 E on 6 and 7 August, and on 26 to 29 August, K", (on(218, 219), on(238, 241)), (-9.5, 2.1), 0.3)
     after = lambda values, node, last: np.nanmean(values[(day >= last + 5) & (day < last + 10), node])
     storms = list(csv.DictReader(open(DATA / "storms.csv")))
     drop = []

@@ -3,37 +3,39 @@ Section 2: Landsat
   [PASS] new and lost water, square km: 160.934 0.792
   [PASS] the lake: area, largest body, square km: 157.835 133.081
   [PASS] its centre, degrees: 33.79 114.274
-  [PASS] part of the lake darker than 0.06 and 0.08 in band 7, square km: 109.656 137.696
+  [PASS] its area with limits of 0.06, 0.08, 0.12 and 0.14 in band 7, square km: 107.672 134.867 175.774 194.382
   [PASS] water in its place on 6 May, 29 June, 9 September, 15 October 1975: 0 0.002 0.003 0.055
   [PASS] and on 29 July 1976, 10 August and 6 September 1979: 0.006 0.002 0.016
   [PASS] lake in the picture of 21 August, square km: 4.133
   [PASS] water there on 21 August and on 16 July: 0.879 0
   [PASS] pictures of 1973 to 1983 that show at least half of its place (from a table): 44
+  [PASS] of these, from July to September: 8
   [PASS] of these, with water in more than 0.06 of it: 19750822 19760623 19811115
+  [PASS] 23 June 1976: water by the rule in the land around the lake: 0.521
   [PASS] 1975-08-22: medians of bands 5, 6, 7, and water in both infrared bands: 0.116 0.087 0.051 0.915
   [PASS] 1976-06-23: medians of bands 5, 6, 7, and water in both infrared bands: 0.152 0.166 0.034 0.226
   [PASS] 1981-11-15: medians of bands 5, 6, 7, and water in both infrared bands: 0.135 0.157 0.154 0.004
 Section 3: Nimbus 5
-  [PASS] nights of 1973, of 1974, of August 1975: 3 17 4
-  [PASS] the box on 22, 26, 28, 30 August 1975, K: -17.213 -14.301 -11.302 -10.895
-  [PASS] lowest and highest of the other nights, K: -6.398 7.039
-  [PASS] west, 32.5 to 33.7 N, 114.0 to 115.3 E: the four nights, and the lowest other night, K: -23.481 -16.623 -12.867 -12.565 -6.693
-  [PASS] east, 32.3 to 33.3 N, 115.6 to 117.2 E: the four nights, and the lowest other night, K: -24.221 -20.977 -13.432 -17.258 -8.722
-  [PASS] north, 34.3 to 35.3 N, 113.8 to 115.6 E: the four nights, and the lowest other night, K: -0.789 -1.023 -0.972 0.655 -3.584
-  [PASS] coldest cell on 22 August: K, latitude, longitude: -35.164 32.75 116.25
-  [PASS] coldest cell on 26 August: K, latitude, longitude: -37.086 32.75 115.75
-  [PASS] coldest cell on 28 August: K, latitude, longitude: -27.749 32.75 115.75
-  [PASS] coldest cell on 30 August: K, latitude, longitude: -26.984 32.75 116
-  [PASS] 22 August at the lake (33.75 and 33.5 N, 114.5 E), K: -24.35 -28.02
-  [PASS] 22 August north of it (34.5 N, 114.5 E), K: -3.192
-  [PASS] 22 August on the plain of the Hong and Ru rivers (33.25 N, 114.5 and 115.0 E), K: -30.771 -33.535
+  [PASS] nights of 1973, of 1974, of August 1975: 1 16 4
+  [PASS] the box on 22, 26, 28, 30 August 1975, K: -17.892 -14.984 -11.984 -11.578
+  [PASS] lowest and highest of the other nights, K: -5.402 6.381
+  [PASS] plain, 32.5 to 33.7 N, 114.0 to 115.3 E: the four nights, and the lowest other night, K: -24.076 -17.221 -13.465 -13.163 -6.242
+  [PASS] east, 32.3 to 33.3 N, 115.6 to 117.2 E: the four nights, and the lowest other night, K: -24.988 -21.805 -14.26 -18.084 -9.7
+  [PASS] south, 31.3 to 32.1 N, 113.6 to 115.2 E: the four nights, and the lowest other night, K: -11.82 -12.362 -10.375 -5.972 -6.089
+  [PASS] hills, 32.5 to 33.7 N, 112.0 to 113.2 E: the four nights, and the lowest other night, K: -0.116 -5.343 0.408 -2.545 -4.067
+  [PASS] 22 August beside the lake (33.75 and 33.5 N, 114.5 E), K: -24.805 -28.411
+  [PASS] 22 August on the plain (33.25 N, 114.5 and 115.0 E), K: -31.327 -34.119
+  [PASS] 28 May 1975, day pass: plain and east against the northern plain, K: -16.554 -26.523
+  [PASS] 28 May 1975, night pass: plain and east against the northern plain, K: 4.391 8.708
 Section 3: rain in August 1975
   [PASS] Zhumadian, 4 to 8, 14 to 22, 17 to 22, 23 to 30 August, mm: 427 7.3 1.6 3.6
-  [PASS] Bengbu, 14 to 22 and 17 to 22 August, mm: 222.8 86.4
+  [PASS] Bengbu, 14 to 22 August, mm: 222.8
+  [PASS] Huoshan, 13 to 21 August, mm: 437.1
 Section 4: Nimbus 6
   [PASS] 31.65 GHz: lowest value K, km from 33.0 N 114.5 E, lowest far value K, ratio: -14.799 46.628 -8.355 1.771
   [PASS] 22.235 GHz: lowest value K, km from 33.0 N 114.5 E, lowest far value K, ratio: -9.537 0 -6.648 1.435
   [PASS] the values at 33.0 N, 114.5 E, K: -13.879 -9.537
+  [PASS] 31.65 GHz at 33.0 N, 114.5 E on 6 and 7 August, and on 26 to 29 August, K: -9.487 2.087
   [PASS] other storms: 9
   [PASS] 5 to 9 days after the rain: the flood, K: -13.837 -10.819
   [PASS] deepest of the other storms, K: -6.922 -5.66
@@ -42,4 +44,4 @@ Section 4: Nimbus 6
   [PASS] first days of these windows: 194 197 242 245 257
   [PASS] nodes at which this happens: 4
 
-39 checks passed, 0 failed
+41 checks passed, 0 failed

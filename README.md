@@ -11,19 +11,23 @@
 ## Result
 
 In August 1975 the rain of Typhoon Nina broke the Banqiao dam and dozens of others in the Chinese province of
-Henan. It was one of the deadliest floods on record. Three American satellites recorded it.
+Henan. It was one of the deadliest floods on record. Two American satellites recorded it, and a third has a signal
+that fits.
 
-- A picture of Landsat 2 from 22 August 1975 has a lake of at least 158 square kilometres west of the town of
+- A picture of Landsat 2 from 22 August 1975 has a lake of about 158 square kilometres west of the town of
   Xihua. Villages stand in it as islands. It is absent on 29 June and on 9 September.
 - In 44 usable pictures of the place from 1973 to 1983 the lake appears once.
+- A newspaper account of 2009 describes a flood in this district after the Sha river broke its dike. The water is
+  not from the Banqiao reservoir.
 - On the night of the same day Nimbus 5 measured a cold zone in the microwave, the sign of open water and soaked
   ground. It lies around this lake and on the plain of the Hong and Ru rivers below the Banqiao dam.
-- On four nights from 22 to 30 August this plain is 12.6 to 23.5 kelvins colder than in August 1973 and 1974. The
-  lowest of 20 nights of those years is 6.7 kelvins below the others.
+- On four nights from 22 to 30 August this plain is 13.2 to 24.1 kelvins colder, relative to the plain farther
+  north, than on 17 nights of August and early September 1973 and 1974. The lowest of those nights is 6.2 kelvins
+  below the others.
 
-The lake comes from a break in the dike of the Sha river, not from the Banqiao reservoir. The coarser radiometer of
-Nimbus 6 shows a drop at the same place, but heavy rain elsewhere gave drops as deep in 5 of 39 other periods.
-That signal cannot stand alone, and one of the tests fixed beforehand failed for this reason.
+The coarser radiometer of Nimbus 6 shows a drop at the same place. Drops as deep came in three other cases after
+heavy rain, so this signal cannot stand alone. One of the tests fixed beforehand failed for this reason, and the
+paper reports it.
 
 We found no earlier satellite study of this flood. Chinese journals that are closed to search engines were not covered.
 

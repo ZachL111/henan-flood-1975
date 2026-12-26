@@ -74,7 +74,7 @@ def lake():
 def microwave():
     z = np.load(ROOT / "data/esmr_nights.npz")
     nights = [k for k in z.files if k[0] == "1"]
-    other, flood = [k for k in nights if k[:4] != "1975"], [k for k in nights if k[:4] == "1975"]
+    other, flood = [k for k in nights if k[:4] != "1975" and k not in v.LEFT_OUT], [k for k in nights if k[:4] == "1975"]
     mean = lambda keys: np.nanmean([z[k] for k in keys], 0)
     la, lo = z["glat"], z["glon"]
     box = (la[:, None] >= 31.9) & (la[:, None] <= 33.9) & (lo[None] >= 113.5) & (lo[None] <= 116.5)
@@ -114,7 +114,7 @@ def microwave():
         side.plot([when(other[n]) for n in i], [a[n] for n in i], marker, ms=4.6, mfc="white", mec=GREY, mew=1.0)
     side.plot([when(k) for k in flood], b, "o", ms=6, color=BLUE)
     side.text(233, -19.6, "1975", fontsize=9, ha="center")
-    side.text(250.5, 9.6, "1974 (circles), 1973 (squares)", fontsize=8.5, ha="right")
+    side.text(250.5, 9.6, "1974 (circles), 1973 (square)", fontsize=8.5, ha="right")
     side.set(ylim=(-21, 12), xlim=(219, 251), yticks=(-20, -10, 0, 10))
     side.set_xticks([date(1975, m_, d).timetuple().tm_yday for m_, d in ((8, 10), (8, 20), (8, 30))])
     side.set_xticklabels(["10 Aug", "20 Aug", "30 Aug"])
