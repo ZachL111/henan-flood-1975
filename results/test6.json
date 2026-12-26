@@ -1,0 +1,603 @@
+{
+ "result": "FAIL",
+ "files": 305,
+ "scans_dropped": 311,
+ "passes": 329,
+ "windows": 39,
+ "windows_without_nodes": 0,
+ "nodes_times_windows": 38401,
+ "windows_with_such_a_node": 5,
+ "limit_K": [
+  -13.88,
+  -9.54
+ ],
+ "rows": [
+  {
+   "first_day": 182,
+   "last_day": 190,
+   "touches_the_flood": false,
+   "nodes": 923,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.0,
+    116.5,
+    -11.7,
+    -6.7
+   ]
+  },
+  {
+   "first_day": 185,
+   "last_day": 193,
+   "touches_the_flood": false,
+   "nodes": 991,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    36.5,
+    117.5,
+    -16.4,
+    -8.5
+   ]
+  },
+  {
+   "first_day": 188,
+   "last_day": 196,
+   "touches_the_flood": false,
+   "nodes": 753,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.0,
+    117.0,
+    -16.5,
+    -9.1
+   ]
+  },
+  {
+   "first_day": 191,
+   "last_day": 199,
+   "touches_the_flood": false,
+   "nodes": 1027,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    24.0,
+    114.5,
+    -10.5,
+    -7.8
+   ]
+  },
+  {
+   "first_day": 194,
+   "last_day": 202,
+   "touches_the_flood": false,
+   "nodes": 1019,
+   "as_low": 1,
+   "where": [
+    [
+     24.0,
+     114.0,
+     -13.9,
+     -10.8
+    ]
+   ],
+   "nearest_to_it": [
+    24.0,
+    114.0,
+    -13.9,
+    -10.8
+   ]
+  },
+  {
+   "first_day": 197,
+   "last_day": 205,
+   "touches_the_flood": false,
+   "nodes": 1044,
+   "as_low": 2,
+   "where": [
+    [
+     24.0,
+     113.5,
+     -14.6,
+     -10.1
+    ],
+    [
+     24.0,
+     114.0,
+     -19.4,
+     -13.6
+    ]
+   ],
+   "nearest_to_it": [
+    24.0,
+    114.0,
+    -19.4,
+    -13.6
+   ]
+  },
+  {
+   "first_day": 200,
+   "last_day": 208,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    28.0,
+    112.5,
+    -9.1,
+    -5.7
+   ]
+  },
+  {
+   "first_day": 203,
+   "last_day": 211,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    36.5,
+    114.5,
+    -10.0,
+    -6.7
+   ]
+  },
+  {
+   "first_day": 206,
+   "last_day": 214,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    29.0,
+    113.5,
+    -13.8,
+    -7.9
+   ]
+  },
+  {
+   "first_day": 209,
+   "last_day": 217,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    28.5,
+    113.5,
+    -12.0,
+    -6.6
+   ]
+  },
+  {
+   "first_day": 212,
+   "last_day": 220,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    29.0,
+    113.0,
+    -10.4,
+    -6.4
+   ]
+  },
+  {
+   "first_day": 215,
+   "last_day": 223,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    28.5,
+    111.5,
+    -9.1,
+    -6.2
+   ]
+  },
+  {
+   "first_day": 218,
+   "last_day": 226,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    41.0,
+    107.5,
+    -7.6,
+    -6.2
+   ]
+  },
+  {
+   "first_day": 221,
+   "last_day": 229,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    30.0,
+    112.0,
+    -8.4,
+    -5.3
+   ]
+  },
+  {
+   "first_day": 224,
+   "last_day": 232,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    28.5,
+    106.0,
+    -7.9,
+    -5.5
+   ]
+  },
+  {
+   "first_day": 227,
+   "last_day": 235,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    29.0,
+    115.5,
+    -7.0,
+    -4.6
+   ]
+  },
+  {
+   "first_day": 230,
+   "last_day": 238,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    42.0,
+    106.5,
+    -7.7,
+    -7.8
+   ]
+  },
+  {
+   "first_day": 233,
+   "last_day": 241,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    42.0,
+    110.5,
+    -10.1,
+    -9.0
+   ]
+  },
+  {
+   "first_day": 236,
+   "last_day": 244,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    41.5,
+    111.5,
+    -11.5,
+    -11.2
+   ]
+  },
+  {
+   "first_day": 239,
+   "last_day": 247,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    39.0,
+    110.5,
+    -10.7,
+    -9.9
+   ]
+  },
+  {
+   "first_day": 242,
+   "last_day": 250,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 1,
+   "where": [
+    [
+     37.0,
+     117.0,
+     -15.1,
+     -9.6
+    ]
+   ],
+   "nearest_to_it": [
+    37.0,
+    117.0,
+    -15.1,
+    -9.6
+   ]
+  },
+  {
+   "first_day": 245,
+   "last_day": 253,
+   "touches_the_flood": true,
+   "nodes": 897,
+   "as_low": 1,
+   "where": [
+    [
+     37.0,
+     117.0,
+     -15.4,
+     -12.0
+    ]
+   ],
+   "nearest_to_it": [
+    37.0,
+    117.0,
+    -15.4,
+    -12.0
+   ]
+  },
+  {
+   "first_day": 248,
+   "last_day": 256,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.0,
+    104.0,
+    -12.9,
+    -12.1
+   ]
+  },
+  {
+   "first_day": 251,
+   "last_day": 259,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    36.0,
+    111.5,
+    -10.2,
+    -8.7
+   ]
+  },
+  {
+   "first_day": 254,
+   "last_day": 262,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    34.0,
+    116.0,
+    -11.0,
+    -9.9
+   ]
+  },
+  {
+   "first_day": 257,
+   "last_day": 265,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 1,
+   "where": [
+    [
+     33.0,
+     115.5,
+     -14.0,
+     -12.8
+    ]
+   ],
+   "nearest_to_it": [
+    33.0,
+    115.5,
+    -14.0,
+    -12.8
+   ]
+  },
+  {
+   "first_day": 260,
+   "last_day": 268,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    34.5,
+    116.0,
+    -12.7,
+    -11.1
+   ]
+  },
+  {
+   "first_day": 263,
+   "last_day": 271,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    34.5,
+    114.5,
+    -12.9,
+    -11.6
+   ]
+  },
+  {
+   "first_day": 266,
+   "last_day": 274,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    33.0,
+    114.5,
+    -7.8,
+    -6.9
+   ]
+  },
+  {
+   "first_day": 269,
+   "last_day": 277,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    38.0,
+    110.0,
+    -8.5,
+    -7.9
+   ]
+  },
+  {
+   "first_day": 272,
+   "last_day": 280,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.5,
+    110.5,
+    -7.0,
+    -6.9
+   ]
+  },
+  {
+   "first_day": 275,
+   "last_day": 283,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    41.0,
+    108.0,
+    -6.1,
+    -6.7
+   ]
+  },
+  {
+   "first_day": 278,
+   "last_day": 286,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    31.0,
+    118.0,
+    -7.9,
+    -8.8
+   ]
+  },
+  {
+   "first_day": 281,
+   "last_day": 289,
+   "touches_the_flood": false,
+   "nodes": 1040,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    31.5,
+    118.5,
+    -8.3,
+    -9.9
+   ]
+  },
+  {
+   "first_day": 284,
+   "last_day": 292,
+   "touches_the_flood": false,
+   "nodes": 1003,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    32.0,
+    115.5,
+    -9.4,
+    -9.8
+   ]
+  },
+  {
+   "first_day": 287,
+   "last_day": 295,
+   "touches_the_flood": false,
+   "nodes": 1012,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    28.5,
+    117.0,
+    -11.3,
+    -11.3
+   ]
+  },
+  {
+   "first_day": 290,
+   "last_day": 298,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.5,
+    106.5,
+    -8.5,
+    -7.2
+   ]
+  },
+  {
+   "first_day": 293,
+   "last_day": 301,
+   "touches_the_flood": false,
+   "nodes": 1046,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.0,
+    107.0,
+    -9.9,
+    -9.4
+   ]
+  },
+  {
+   "first_day": 296,
+   "last_day": 304,
+   "touches_the_flood": false,
+   "nodes": 1043,
+   "as_low": 0,
+   "where": [],
+   "nearest_to_it": [
+    37.0,
+    106.5,
+    -9.6,
+    -9.6
+   ]
+  }
+ ]
+}

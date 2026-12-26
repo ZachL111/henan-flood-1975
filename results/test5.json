@@ -1,0 +1,184 @@
+{
+ "result": "PASS",
+ "nights_1973_1974": {
+  "1973m0810t154925": 0.67,
+  "1973m0829t154333": -5.73,
+  "1973m0905t154645": -2.05,
+  "1974m0811t154921": -6.4,
+  "1974m0815t162017": 6.04,
+  "1974m0816t153633": 4.5,
+  "1974m0817t163441": 4.51,
+  "1974m0820t160625": 1.27,
+  "1974m0821t152521": -0.57,
+  "1974m0822t162257": 7.04,
+  "1974m0823t154017": 2.39,
+  "1974m0825t155441": 0.65,
+  "1974m0827t161321": 3.08,
+  "1974m0828t152905": -0.63,
+  "1974m0829t162537": 0.43,
+  "1974m0830t154225": -0.45,
+  "1974m0901t155753": -4.62,
+  "1974m0903t161457": -3.89,
+  "1974m0904t153353": -3.5,
+  "1974m0905t163337": -1.81
+ },
+ "nights_1975": {
+  "1975m0822t151027": -17.21,
+  "1975m0826t154123": -14.3,
+  "1975m0828t160211": -11.3,
+  "1975m0830t161455": -10.9
+ },
+ "package_maps_reproduced": true,
+ "night_passes_not_used": {
+  "1973m0811t150509": {
+   "night": true,
+   "flat": true,
+   "cells": 34
+  },
+  "1973m0811t164837": {
+   "night": true,
+   "flat": true,
+   "cells": 47
+  },
+  "1973m0812t160349": {
+   "night": true,
+   "flat": true,
+   "cells": 104
+  },
+  "1973m0813t152109": {
+   "night": true,
+   "flat": true,
+   "cells": 61
+  },
+  "1973m0817t155341": {
+   "night": true,
+   "flat": true,
+   "cells": 92
+  },
+  "1973m0819t160837": {
+   "night": true,
+   "flat": true,
+   "cells": 101
+  },
+  "1973m0823t164005": {
+   "night": true,
+   "flat": true,
+   "cells": 63
+  },
+  "1973m0824t155549": {
+   "night": true,
+   "flat": true,
+   "cells": 104
+  },
+  "1973m0826t161117": {
+   "night": true,
+   "flat": true,
+   "cells": 74
+  },
+  "1973m0902t161501": {
+   "night": true,
+   "flat": true,
+   "cells": 40
+  },
+  "1974m0810t163057": {
+   "night": true,
+   "flat": true,
+   "cells": 83
+  },
+  "1974m0812t150433": {
+   "night": true,
+   "flat": false,
+   "cells": 37
+  },
+  "1974m0812t164801": {
+   "night": true,
+   "flat": false,
+   "cells": 43
+  },
+  "1974m0813t160521": {
+   "night": true,
+   "flat": true,
+   "cells": 104
+  },
+  "1974m0814t152033": {
+   "night": true,
+   "flat": true,
+   "cells": 62
+  },
+  "1974m0819t150849": {
+   "night": true,
+   "flat": false,
+   "cells": 42
+  },
+  "1974m0819t165145": {
+   "night": true,
+   "flat": false,
+   "cells": 40
+  },
+  "1974m0821t171025": {
+   "night": true,
+   "flat": false,
+   "cells": 17
+  },
+  "1974m0824t145705": {
+   "night": true,
+   "flat": false,
+   "cells": 21
+  },
+  "1974m0824t163857": {
+   "night": true,
+   "flat": false,
+   "cells": 58
+  },
+  "1974m0826t151305": {
+   "night": true,
+   "flat": false,
+   "cells": 44
+  },
+  "1974m0826t165425": {
+   "night": true,
+   "flat": false,
+   "cells": 34
+  },
+  "1974m0902t151337": {
+   "night": true,
+   "flat": false,
+   "cells": 52
+  },
+  "1974m0902t165841": {
+   "night": true,
+   "flat": false,
+   "cells": 28
+  },
+  "1975m0528t160103": {
+   "night": true,
+   "flat": false,
+   "cells": 104
+  },
+  "1975m0530t161735": {
+   "night": true,
+   "flat": false,
+   "cells": 104
+  },
+  "1975m0601t163543": {
+   "night": true,
+   "flat": false,
+   "cells": 63
+  },
+  "1975m0820t145615": {
+   "night": true,
+   "flat": false,
+   "cells": 35
+  },
+  "1975m0820t163855": {
+   "night": true,
+   "flat": false,
+   "cells": 43
+  },
+  "1975m0905t151755": {
+   "night": true,
+   "flat": true,
+   "cells": 90
+  }
+ }
+}

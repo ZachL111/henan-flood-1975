@@ -1,0 +1,302 @@
+[
+ {
+  "days": [
+   194,
+   202
+  ],
+  "node": [
+   24.0,
+   114.0
+  ],
+  "K": [
+   -13.9,
+   -10.8
+  ],
+  "km_from_flood": 1002,
+  "gauges": [
+   {
+    "gauge": "Shaoguan",
+    "km": 85,
+    "baseline_mm": 2.5,
+    "between_mm": 60.9,
+    "window_mm": 71.3,
+    "wettest_day": [
+     60.9,
+     193
+    ]
+   },
+   {
+    "gauge": "Ganzhou",
+    "km": 231,
+    "baseline_mm": 0.1,
+    "between_mm": 28.4,
+    "window_mm": 18.7,
+    "wettest_day": [
+     27.7,
+     193
+    ]
+   },
+   {
+    "gauge": "Lingling",
+    "km": 345,
+    "baseline_mm": 16.1,
+    "between_mm": 0.0,
+    "window_mm": 21.9,
+    "wettest_day": [
+     18.5,
+     197
+    ]
+   }
+  ]
+ },
+ {
+  "days": [
+   197,
+   205
+  ],
+  "node": [
+   24.0,
+   113.5
+  ],
+  "K": [
+   -14.6,
+   -10.1
+  ],
+  "km_from_flood": 1005,
+  "gauges": [
+   {
+    "gauge": "Shaoguan",
+    "km": 75,
+    "baseline_mm": 62.0,
+    "between_mm": 57.9,
+    "window_mm": 16.7,
+    "wettest_day": [
+     38.0,
+     194
+    ]
+   },
+   {
+    "gauge": "Ganzhou",
+    "km": 257,
+    "baseline_mm": 28.5,
+    "between_mm": 8.9,
+    "window_mm": 34.2,
+    "wettest_day": [
+     24.2,
+     204
+    ]
+   },
+   {
+    "gauge": "Lingling",
+    "km": 312,
+    "baseline_mm": 11.2,
+    "between_mm": 3.2,
+    "window_mm": 18.7,
+    "wettest_day": [
+     18.5,
+     197
+    ]
+   }
+  ]
+ },
+ {
+  "days": [
+   197,
+   205
+  ],
+  "node": [
+   24.0,
+   114.0
+  ],
+  "K": [
+   -19.4,
+   -13.6
+  ],
+  "km_from_flood": 1002,
+  "gauges": [
+   {
+    "gauge": "Shaoguan",
+    "km": 85,
+    "baseline_mm": 62.0,
+    "between_mm": 57.9,
+    "window_mm": 16.7,
+    "wettest_day": [
+     38.0,
+     194
+    ]
+   },
+   {
+    "gauge": "Ganzhou",
+    "km": 231,
+    "baseline_mm": 28.5,
+    "between_mm": 8.9,
+    "window_mm": 34.2,
+    "wettest_day": [
+     24.2,
+     204
+    ]
+   },
+   {
+    "gauge": "Lingling",
+    "km": 345,
+    "baseline_mm": 11.2,
+    "between_mm": 3.2,
+    "window_mm": 18.7,
+    "wettest_day": [
+     18.5,
+     197
+    ]
+   }
+  ]
+ },
+ {
+  "days": [
+   242,
+   250
+  ],
+  "node": [
+   37.0,
+   117.0
+  ],
+  "K": [
+   -15.1,
+   -9.6
+  ],
+  "km_from_flood": 500,
+  "gauges": [
+   {
+    "gauge": "Jinan",
+    "km": 45,
+    "baseline_mm": 0.0,
+    "between_mm": 2.0,
+    "window_mm": 143.1,
+    "wettest_day": [
+     85.1,
+     244
+    ]
+   },
+   {
+    "gauge": "Huimin",
+    "km": 73,
+    "baseline_mm": 3.5,
+    "between_mm": 9.5,
+    "window_mm": 55.4,
+    "wettest_day": [
+     49.9,
+     242
+    ]
+   },
+   {
+    "gauge": "Cangzhou",
+    "km": 149,
+    "baseline_mm": 0.0,
+    "between_mm": 6.4,
+    "window_mm": 2.6,
+    "wettest_day": [
+     6.4,
+     239
+    ]
+   }
+  ]
+ },
+ {
+  "days": [
+   245,
+   253
+  ],
+  "node": [
+   37.0,
+   117.0
+  ],
+  "K": [
+   -15.4,
+   -12.0
+  ],
+  "km_from_flood": 500,
+  "gauges": [
+   {
+    "gauge": "Jinan",
+    "km": 45,
+    "baseline_mm": 2.0,
+    "between_mm": 141.8,
+    "window_mm": 1.3,
+    "wettest_day": [
+     85.1,
+     244
+    ]
+   },
+   {
+    "gauge": "Huimin",
+    "km": 73,
+    "baseline_mm": 13.0,
+    "between_mm": 53.3,
+    "window_mm": 2.1,
+    "wettest_day": [
+     49.9,
+     242
+    ]
+   },
+   {
+    "gauge": "Cangzhou",
+    "km": 149,
+    "baseline_mm": 6.4,
+    "between_mm": 2.3,
+    "window_mm": 9.7,
+    "wettest_day": [
+     9.4,
+     253
+    ]
+   }
+  ]
+ },
+ {
+  "days": [
+   257,
+   265
+  ],
+  "node": [
+   33.0,
+   115.5
+  ],
+  "K": [
+   -14.0,
+   -12.8
+  ],
+  "km_from_flood": 93,
+  "gauges": [
+   {
+    "gauge": "Boxian",
+    "km": 101,
+    "baseline_mm": 33.4,
+    "between_mm": 31.9,
+    "window_mm": 53.7,
+    "wettest_day": [
+     28.2,
+     263
+    ]
+   },
+   {
+    "gauge": "Zhumadian",
+    "km": 138,
+    "baseline_mm": 29.4,
+    "between_mm": 31.9,
+    "window_mm": 47.4,
+    "wettest_day": [
+     21.5,
+     263
+    ]
+   },
+   {
+    "gauge": "Xinyang",
+    "km": 167,
+    "baseline_mm": 3.8,
+    "between_mm": 94.7,
+    "window_mm": 101.4,
+    "wettest_day": [
+     86.6,
+     263
+    ]
+   }
+  ]
+ }
+]
