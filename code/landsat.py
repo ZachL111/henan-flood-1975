@@ -8,6 +8,7 @@ import rasterio
 from rasterio.warp import Resampling, reproject, transform
 from scipy import ndimage as ndi
 
+from lineup import line_up
 from scams import ROOT
 
 SRC = ROOT / "data/external/landsat"
@@ -32,26 +33,6 @@ def band(scene, b):
     return out
 
 
-def shift_between(a, b, size=512, reach=40):
-    """Shift of picture b against a in points: median over tiles of the peak of the correlation of band 5 detail."""
-    hp = lambda x: np.where(np.isfinite(x), x - ndi.uniform_filter(np.nan_to_num(x, nan=np.nanmedian(x)), 31), 0)
-    A, B, found = hp(a), hp(b), []
-    for i in range(0, SHAPE[0] - size + 1, size // 2):
-        for j in range(0, SHAPE[1] - size + 1, size // 2):
-            s = np.s_[i:i + size, j:j + size]
-            if min(np.isfinite(a[s]).mean(), np.isfinite(b[s]).mean()) < 0.95:
-                continue
-            x, y = (np.clip(p[s], *np.percentile(p[s], (1, 99))) for p in (A, B))
-            f = np.fft.fft2(x) * np.conj(np.fft.fft2(y))
-            c = np.fft.fftshift(np.fft.ifft2(f / (np.abs(f) + 1e-9)).real)
-            m = c[size // 2 - reach:size // 2 + reach + 1, size // 2 - reach:size // 2 + reach + 1]
-            k = np.unravel_index(m.argmax(), m.shape)
-            if m.max() > 8 * m.std():
-                found.append((k[0] - reach, k[1] - reach))
-    f = np.array(found)
-    return np.median(f, 0), np.percentile(np.abs(f - np.median(f, 0)), 75, axis=0), len(f)
-
-
 def main():
     yy, xx = np.mgrid[0:SHAPE[0]:20, 0:SHAPE[1]:20]
     lo, la = transform("EPSG:32649", "EPSG:4326", (E0 + (xx + 10) * PX).ravel(), (N1 - (yy + 10) * PX).ravel())
@@ -60,15 +41,23 @@ def main():
     area = np.zeros(SHAPE, bool)
     area[:lat.shape[0], :lat.shape[1]] = (lat >= 33.4) & (lat <= 34.2) & (lon >= 113.0) & (lon <= 116.6)
     out, keep = {}, {}
-    ball = lambda km_: ndi.distance_transform_edt
     for path, (before, after) in PAIRS.items():
         p = {}
         for w, scene in (("before", before), ("after", after)):
             b5, b7 = band(scene, 5), band(scene, 7)
             p[w] = [b5, b7]
-        s, spread, n = shift_between(p["before"][0], p["after"][0])
-        s = np.round(s).astype(int)
-        p["after"] = [np.roll(x, tuple(s), (0, 1)) for x in p["after"]]
+        # both pictures of path 133 are only roughly placed, so they are lined up with the exactly placed picture of 9 September; no water is counted in that one
+        ref = p["before"] if path == "132" else [band("LM02_L1TP_133036_19750909", b) for b in (5, 7)]
+        notes = {}
+        for w in ("before", "after"):
+            if p[w] is ref:
+                continue
+            got, notes[w] = line_up(ref, p[w])
+            p[w] = got
+        if any(v is None for v in p.values()):
+            out[path] = dict(before=before[-8:], after=after[-8:], lining_up=notes, note="could not be lined up, nothing compared", new_km2=0.0, lost_km2=0.0)
+            print(path, json.dumps(out[path]), flush=True)
+            continue
         ok = area.copy()
         for w in p:
             b5, b7 = p[w]
@@ -79,7 +68,7 @@ def main():
         near = {w: ndi.distance_transform_edt(~water[w]) * PX <= 300 if water[w].any() else np.zeros(SHAPE, bool) for w in p}
         new, lost = water["after"] & ~near["before"], water["before"] & ~near["after"]
         k = PX * PX / 1e6
-        out[path] = dict(before=before[-8:], after=after[-8:], shift_points=[int(x) for x in s], shift_spread=[float(x) for x in spread], tiles=n, seen_km2=round(float(ok.sum() * k)),
+        out[path] = dict(before=before[-8:], after=after[-8:], lining_up=notes, seen_km2=round(float(ok.sum() * k)),
                          water_before_km2=round(float(water["before"].sum() * k), 1), water_after_km2=round(float(water["after"].sum() * k), 1),
                          new_km2=round(float(new.sum() * k), 1), lost_km2=round(float(lost.sum() * k), 1))
         keep.update({f"new_{path}": new, f"ok_{path}": ok, f"after_{path}": water["after"], f"before_{path}": water["before"]})

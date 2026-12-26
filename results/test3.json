@@ -1,7 +1,45 @@
 {
+ "132": {
+  "before": "19750716",
+  "after": "19750821",
+  "lining_up": {
+   "after": {
+    "tiles": 7,
+    "used": 6,
+    "shift_down": 0.0,
+    "shift_right": -3.5,
+    "largest_misfit_points": 0.9,
+    "lowest_peak": 12.9
+   }
+  },
+  "seen_km2": 5780,
+  "water_before_km2": 5.4,
+  "water_after_km2": 13.2,
+  "new_km2": 9.7,
+  "lost_km2": 2.0
+ },
+ "133": {
+  "before": "19750804",
+  "after": "19750822",
+  "lining_up": {
+   "before": {
+    "tiles": 7,
+    "used": 0
+   },
+   "after": {
+    "tiles": 9,
+    "used": 9,
+    "shift_down": 14.0,
+    "shift_right": -78.0,
+    "largest_misfit_points": 1.1,
+    "lowest_peak": 47.5
+   }
+  },
+  "note": "could not be lined up, nothing compared",
+  "new_km2": 0.0,
+  "lost_km2": 0.0
+ },
  "result": "NO SUPPORT",
- "132": {"before": "19750716", "after": "19750821", "seen_km2": 5788, "new_km2": 9.5, "lost_km2": 2.0},
- "133": {"before": "19750804", "after": "19750822", "note": "the picture of 4 August is full of small clouds (the catalogue says 12 percent), it could not be lined up and nothing in it can be compared"},
- "new_km2": 9.5,
+ "new_km2": 9.7,
  "lost_km2": 2.0
 }

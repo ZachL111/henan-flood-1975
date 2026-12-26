@@ -1,0 +1,105 @@
+{
+ "new_km2": 160.9,
+ "lost_km2": 0.8,
+ "compared_km2": 5493,
+ "sheet_km2": 157.8,
+ "largest_body_km2": 133.1,
+ "lining_up": {
+  "1975-06-29": {
+   "tiles": 9,
+   "used": 6,
+   "shift_down": 0.0,
+   "shift_right": 1.0,
+   "largest_misfit_points": 1.3,
+   "lowest_peak": 10.7
+  },
+  "1975-08-22": {
+   "tiles": 9,
+   "used": 9,
+   "shift_down": 14.0,
+   "shift_right": -78.0,
+   "largest_misfit_points": 1.1,
+   "lowest_peak": 47.5
+  },
+  "1975-05-06": {
+   "tiles": 9,
+   "used": 9,
+   "shift_down": -1.0,
+   "shift_right": 0.0,
+   "largest_misfit_points": 1.1,
+   "lowest_peak": 20.5
+  },
+  "1975-09-09": "reference",
+  "1975-10-15": {
+   "tiles": 8,
+   "used": 8,
+   "shift_down": -1.0,
+   "shift_right": 1.0,
+   "largest_misfit_points": 1.0,
+   "lowest_peak": 70.0
+  },
+  "1976-07-29": {
+   "tiles": 6,
+   "used": 6,
+   "shift_down": -1.0,
+   "shift_right": 1.0,
+   "largest_misfit_points": 0.4,
+   "lowest_peak": 51.2
+  },
+  "1979-08-10": {
+   "tiles": 9,
+   "used": 9,
+   "shift_down": 0.0,
+   "shift_right": 0.0,
+   "largest_misfit_points": 1.1,
+   "lowest_peak": 24.9
+  },
+  "1979-09-06": {
+   "tiles": 9,
+   "used": 9,
+   "shift_down": 0.0,
+   "shift_right": 1.0,
+   "largest_misfit_points": 0.8,
+   "lowest_peak": 18.1
+  }
+ },
+ "water_in_the_sheet": {
+  "1975-06-29": {
+   "seen": 1.0,
+   "share": 0.002
+  },
+  "1975-08-22": {
+   "seen": 1.0,
+   "share": 1.0
+  },
+  "1975-05-06": {
+   "seen": 1.0,
+   "share": 0.0
+  },
+  "1975-09-09": {
+   "seen": 0.92,
+   "share": 0.003
+  },
+  "1975-10-15": {
+   "seen": 1.0,
+   "share": 0.055
+  },
+  "1976-07-29": {
+   "seen": 0.93,
+   "share": 0.006
+  },
+  "1979-08-10": {
+   "seen": 1.0,
+   "share": 0.002
+  },
+  "1979-09-06": {
+   "seen": 0.64,
+   "share": 0.016
+  }
+ },
+ "centre": [
+  33.79,
+  114.274
+ ],
+ "result": "PASS"
+}
